@@ -120,4 +120,4 @@ The S3 backend bucket is configured separately and is not intended to be deleted
 
 ## Disclaimer
 
-This project is intended for learning and portfolio demonstration. Review and harden the infrastructure before using it in a production environment.
+This project is intended for portfolio demonstration.
