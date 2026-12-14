@@ -118,6 +118,3 @@ The S3 backend bucket is configured separately and is not intended to be deleted
 * Managing application credentials with AWS Secrets Manager
 * Verifying deployments and documenting infrastructure with screenshots
 
-## Disclaimer
-
-This project is intended for portfolio demonstration.
